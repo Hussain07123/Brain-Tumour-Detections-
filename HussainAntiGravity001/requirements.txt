@@ -1,0 +1,8 @@
+torch
+torchvision
+monai
+nibabel
+gradio
+matplotlib
+numpy
+scipy
